@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نماذج حية | Bio-Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/templates.css" />
+  </head>
+  <body>
+    <div class="bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="container">
+      <nav
+        class="navbar glass-panel"
+        style="margin-top: 1rem; padding: 1rem 2rem; border-radius: 50px"
+      >
+        <div class="logo">
+          <i class="fa-solid fa-fingerprint text-gradient"></i>
+          <span style="font-weight: 800">Bio-Link</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#features">المميزات</a></li>
+          <li>
+            <a
+              href="templates.html"
+              class="text-gradient"
+              style="font-weight: 700"
+              >نماذج حية</a
+            >
+          </li>
+        </ul>
+        <div
+          class="nav-actions"
+          style="display: flex; gap: 1rem; align-items: center"
+        >
+          <button class="theme-toggle" id="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <a
+            href="dashboard.html"
+            class="btn btn-outline"
+            style="padding: 0.5rem 1.5rem"
+            >تسجيل الدخول</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main class="container" style="padding: 4rem 2rem">
+      <div
+        class="section-header"
+        style="text-align: center; margin-bottom: 4rem"
+      >
+        <h1 style="font-size: 3.5rem; margin-bottom: 1rem">
+          اختر <span class="text-gradient">الستايل</span> الذي يميزك
+        </h1>
+        <p
+          style="
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+          "
+        >
+          تصفح مجموعتنا المنتقاة بعناية من التصاميم. نقرة واحدة ويكون الرابط
+          الخاص بك جاهزاً.
+        </p>
+      </div>
+
+      <div class="templates-gallery">
+        <!-- Style 1: Calm -->
+        <div class="template-wrapper glass-panel">
+          <div class="template-header">
+            <h3>الستايل الهادئ</h3>
+            <span class="tag tag-calm">موصى به</span>
+          </div>
+          <div class="phone-frame">
+            <iframe
+              src="link.html?theme=calm"
+              title="Calm Theme Preview"
+              class="preview-iframe"
+            ></iframe>
+          </div>
+          <div class="template-footer">
+            <p>
+              ألوان ناعمة، تأثيرات خفيفة. مثالي لصناع المحتوي المهتمين باللايف
+              ستايل والتصوير.
+            </p>
+            <a
+              href="dashboard.html?template=calm"
+              class="btn btn-primary"
+              style="width: 100%"
+              >استخدم هذا القالب</a
+            >
+          </div>
+        </div>
+
+        <!-- Style 2: Loud -->
+        <div class="template-wrapper glass-panel">
+          <div class="template-header">
+            <h3>الستايل الصاخب</h3>
+            <span class="tag tag-loud">ملفت</span>
+          </div>
+          <div class="phone-frame">
+            <iframe
+              src="link.html?theme=loud"
+              title="Loud Theme Preview"
+              class="preview-iframe"
+            ></iframe>
+          </div>
+          <div class="template-footer">
+            <p>
+              ألوان جريئة وتدرجات قوية. ممتاز للرياضيين، اليوتيوبرز، وصناع
+              المحتوى الترفيهي.
+            </p>
+            <a
+              href="dashboard.html?template=loud"
+              class="btn btn-primary"
+              style="width: 100%"
+              >استخدم هذا القالب</a
+            >
+          </div>
+        </div>
+
+        <!-- Style 3: Practical -->
+        <div class="template-wrapper glass-panel">
+          <div class="template-header">
+            <h3>الستايل العملي</h3>
+            <span class="tag tag-practical">احترافي</span>
+          </div>
+          <div class="phone-frame">
+            <iframe
+              src="link.html?theme=practical"
+              title="Practical Theme Preview"
+              class="preview-iframe"
+            ></iframe>
+          </div>
+          <div class="template-footer">
+            <p>
+              تصميم نظيف بحدود واضحة ومباشر. الأفضل للشركات الصغيرة،
+              الاستشاريين، والمدربين.
+            </p>
+            <a
+              href="dashboard.html?template=practical"
+              class="btn btn-primary"
+              style="width: 100%"
+              >استخدم هذا القالب</a
+            >
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

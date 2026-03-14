@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bio-Link | منصة البصمة الرقمية</title>
+    <!-- Google Fonts (Tajawal for Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/landing.css" />
+  </head>
+  <body>
+    <!-- Abstract Background -->
+    <div class="bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="container">
+      <nav
+        class="navbar glass-panel"
+        style="margin-top: 1rem; padding: 1rem 2rem; border-radius: 50px"
+      >
+        <div class="logo">
+          <i class="fa-solid fa-fingerprint text-gradient"></i>
+          <span>Bio-Link</span>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#features">المميزات</a></li>
+          <li><a href="templates.html">نماذج حية</a></li>
+        </ul>
+
+        <div
+          class="nav-actions"
+          style="display: flex; gap: 1rem; align-items: center"
+        >
+          <button class="theme-toggle" id="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <a
+            href="dashboard.html"
+            class="btn btn-outline"
+            style="padding: 0.5rem 1.5rem"
+            >تسجيل الدخول</a
+          >
+          <a
+            href="#start"
+            class="btn btn-primary"
+            style="padding: 0.5rem 1.5rem"
+            >ابدأ مجاناً</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero container" id="home">
+        <div class="hero-content text-section">
+          <div class="badge glass-panel">
+            🔥 أفضل بديل لـ Linktree في العالم العربي
+          </div>
+          <h1 class="hero-title">
+            رابط واحد.
+            <span class="text-gradient">ألف طريقة للإبداع!</span>
+          </h1>
+          <p class="hero-subtitle">
+            اجمع كل روابطك، منتجاتك، وأعمالك في "موقع شخصي مصغر" مصمم بأناقة.
+            سهل الإعداد، جميل المظهر، ويجذب المزيد من العملاء لعملك.
+          </p>
+          <div class="hero-cta">
+            <div class="input-group glass-panel">
+              <span class="domain">bio.link/</span>
+              <input
+                type="text"
+                placeholder="اسم_المستخدم"
+                class="username-input"
+              />
+              <button class="btn btn-primary">احجز رابطك</button>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat-item">
+              <h3>+50</h3>
+              <p>قالب احترافي</p>
+            </div>
+            <div class="stat-item">
+              <h3>100%</h3>
+              <p>مجاني للأساسيات</p>
+            </div>
+            <div class="stat-item">
+              <h3>1M+</h3>
+              <p>زيارة يومية</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Phone Mockup -->
+        <div class="hero-visual">
+          <div class="phone-mockup glass-panel">
+            <div class="notch"></div>
+            <div class="phone-screen">
+              <div class="profile-header">
+                <img
+                  src="https://i.pravatar.cc/150?img=47"
+                  alt="Profile Bio"
+                  class="profile-img"
+                />
+                <h2>سارة أحمد</h2>
+                <p>مصممة أزياء | صانعة محتوى</p>
+              </div>
+              <div class="links-container">
+                <a href="#" class="mock-link">
+                  <i class="fa-brands fa-instagram"></i> إنستجرام
+                </a>
+                <a href="#" class="mock-link">
+                  <i class="fa-solid fa-store"></i> متجري الإلكتروني
+                </a>
+                <a href="#" class="mock-link mock-highlight">
+                  <i class="fa-solid fa-fire"></i> أحدث تشكيلة لصيف 2024
+                </a>
+                <a href="#" class="mock-link">
+                  <i class="fa-brands fa-tiktok"></i> تيك توك
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Floating Elements around phone -->
+          <div class="floating-element f-1 glass-panel">
+            <i class="fa-brands fa-tiktok"></i> +1.2K متابع
+          </div>
+          <div class="floating-element f-2 glass-panel">
+            <i class="fa-solid fa-chart-line"></i> نسب نقر عالية
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section
+        class="features container"
+        id="features"
+        style="padding: 5rem 2rem"
+      >
+        <div
+          class="section-header"
+          style="text-align: center; margin-bottom: 4rem"
+        >
+          <h2 style="font-size: 2.5rem; margin-bottom: 1rem">
+            ليه Bio-Link هو <span class="text-gradient">الأفضل</span> لمشروعك؟
+          </h2>
+          <p
+            style="
+              color: var(--text-secondary);
+              max-width: 600px;
+              margin: 0 auto;
+            "
+          >
+            طريقة أسهل، أجمل وأسرع لجمع كل ما يهم متابعيك في مكان واحد وبضغطة
+            زر.
+          </p>
+        </div>
+
+        <div
+          class="features-grid"
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+          "
+        >
+          <div
+            class="feature-card glass-panel"
+            style="
+              padding: 2rem;
+              text-align: center;
+              transition: var(--transition-smooth);
+            "
+          >
+            <div
+              class="icon-wrapper"
+              style="
+                width: 70px;
+                height: 70px;
+                background: var(--glow-primary);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 1.5rem auto;
+                font-size: 1.8rem;
+                color: var(--primary-color);
+              "
+            >
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 style="margin-bottom: 1rem; font-size: 1.5rem">سهولة تامة</h3>
+            <p style="color: var(--text-secondary)">
+              صمم موقعك المصغر في أقل من 5 دقائق بدون أي خبرة برمجية مسبقة، فقط
+              اسحب وأفلت.
+            </p>
+          </div>
+
+          <div
+            class="feature-card glass-panel"
+            style="
+              padding: 2rem;
+              text-align: center;
+              transition: var(--transition-smooth);
+            "
+          >
+            <div
+              class="icon-wrapper"
+              style="
+                width: 70px;
+                height: 70px;
+                background: var(--glow-secondary);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 1.5rem auto;
+                font-size: 1.8rem;
+                color: var(--secondary-color);
+              "
+            >
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h3 style="margin-bottom: 1rem; font-size: 1.5rem">
+              قوالب فنية رائعة
+            </h3>
+            <p style="color: var(--text-secondary)">
+              اختر من بين تشكيلة قوالب مذهلة لتناسب هويتك (هادئ، صاخب، عملي)
+              وعدّل الألوان كما تحب.
+            </p>
+          </div>
+
+          <div
+            class="feature-card glass-panel"
+            style="
+              padding: 2rem;
+              text-align: center;
+              transition: var(--transition-smooth);
+            "
+          >
+            <div
+              class="icon-wrapper"
+              style="
+                width: 70px;
+                height: 70px;
+                background: rgba(16, 185, 129, 0.2);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 1.5rem auto;
+                font-size: 1.8rem;
+                color: #10b981;
+              "
+            >
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <h3 style="margin-bottom: 1rem; font-size: 1.5rem">
+              تحليلات دقيقة
+            </h3>
+            <p style="color: var(--text-secondary)">
+              لوحة تحكم ذكية توضح عدد الزيارات، النقرات على الروابط، وأكثر ما
+              يجذب جمهورك.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section
+        class="cta-section container"
+        id="start"
+        style="padding: 5rem 2rem; text-align: center"
+      >
+        <div
+          class="glass-panel"
+          style="
+            padding: 4rem 2rem;
+            border-radius: 30px;
+            background: linear-gradient(
+              135deg,
+              rgba(99, 102, 241, 0.1),
+              rgba(236, 72, 153, 0.1)
+            );
+          "
+        >
+          <h2 style="font-size: 3rem; margin-bottom: 1.5rem">
+            جاهز لترك <span class="text-gradient">بصمتك الرقمية؟</span>
+          </h2>
+          <p
+            style="
+              color: var(--text-secondary);
+              font-size: 1.2rem;
+              margin-bottom: 2.5rem;
+              max-width: 600px;
+              margin-left: auto;
+              margin-right: auto;
+            "
+          >
+            انضم لآلاف صناع المحتوى وأصحاب المشاريع الذين يستخدمون Bio-Link
+            للوصول السريع لعملائهم.
+          </p>
+          <a
+            href="dashboard.html"
+            class="btn btn-primary"
+            style="font-size: 1.2rem; padding: 1rem 3rem"
+            >ابدأ بناء موقعك الآن</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      style="
+        border-top: 1px solid var(--border-color);
+        padding: 3rem 0;
+        margin-top: 2rem;
+      "
+    >
+      <div
+        class="container"
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 2rem;
+        "
+      >
+        <div class="logo">
+          <i class="fa-solid fa-fingerprint text-gradient"></i>
+          <span>Bio-Link</span>
+        </div>
+
+        <p style="color: var(--text-secondary)">
+          © 2026 جميع الحقوق محفوظة لمنصة Bio-Link
+        </p>
+
+        <div
+          class="social-links"
+          style="
+            display: flex;
+            gap: 1rem;
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+          "
+        >
+          <a href="#" style="transition: var(--transition-smooth)"
+            ><i class="fa-brands fa-twitter"></i
+          ></a>
+          <a href="#" style="transition: var(--transition-smooth)"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="#" style="transition: var(--transition-smooth)"
+            ><i class="fa-brands fa-tiktok"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

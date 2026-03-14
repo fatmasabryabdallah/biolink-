@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم | Bio-Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+  <body class="dashboard-body">
+    <div class="dashboard-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar glass-panel">
+        <div class="sidebar-header">
+          <i class="fa-solid fa-fingerprint text-gradient logo-icon"></i>
+          <h2>Bio-Link</h2>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-item active">
+            <i class="fa-solid fa-link"></i> الروابط
+          </a>
+          <a href="#" class="nav-item">
+            <i class="fa-solid fa-palette"></i> المظهر
+          </a>
+          <a href="#" class="nav-item">
+            <i class="fa-solid fa-chart-simple"></i> التحليلات
+          </a>
+          <a href="#" class="nav-item">
+            <i class="fa-solid fa-gear"></i> الإعدادات
+          </a>
+        </nav>
+
+        <div class="user-profile">
+          <img src="https://i.pravatar.cc/150?img=47" alt="User" />
+          <div class="user-info">
+            <h4>سارة أحمد</h4>
+            <a
+              href="link.html"
+              target="_blank"
+              class="text-gradient"
+              style="font-size: 0.8rem"
+              >bio.link/sara</a
+            >
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content (Editor) -->
+      <main class="editor-area">
+        <header class="editor-header">
+          <h1>إدارة الروابط</h1>
+          <button class="btn btn-primary" id="add-link-btn">
+            <i class="fa-solid fa-plus"></i> إضافة رابط جديد
+          </button>
+        </header>
+
+        <div class="links-list" id="links-container">
+          <!-- Link Item 1 -->
+          <div class="link-edit-card glass-panel">
+            <div class="drag-handle">
+              <i class="fa-solid fa-grip-vertical"></i>
+            </div>
+            <div class="link-inputs">
+              <input
+                type="text"
+                class="input-title"
+                value="متجري الإلكتروني"
+                placeholder="عنوان الرابط"
+              />
+              <input
+                type="url"
+                class="input-url"
+                value="https://store.example.com"
+                placeholder="URL"
+              />
+            </div>
+            <div class="link-actions">
+              <label class="switch">
+                <input type="checkbox" checked />
+                <span class="slider round"></span>
+              </label>
+              <button class="btn-icon text-danger">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Link Item 2 -->
+          <div class="link-edit-card glass-panel">
+            <div class="drag-handle">
+              <i class="fa-solid fa-grip-vertical"></i>
+            </div>
+            <div class="link-inputs">
+              <input
+                type="text"
+                class="input-title"
+                value="أحدث تشكيلة لصيف 2024"
+                placeholder="عنوان الرابط"
+              />
+              <input
+                type="url"
+                class="input-url"
+                value="https://store.example.com/summer"
+                placeholder="URL"
+              />
+            </div>
+            <div class="link-actions">
+              <label class="switch">
+                <input type="checkbox" checked />
+                <span class="slider round"></span>
+              </label>
+              <button class="btn-icon text-danger">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Live Preview Panel -->
+      <aside class="preview-panel">
+        <div class="preview-header">
+          <h3>معاينة حية</h3>
+          <a href="link.html" target="_blank" class="share-btn"
+            ><i class="fa-solid fa-arrow-up-right-from-square"></i> فتح</a
+          >
+        </div>
+        <div class="phone-frame-container">
+          <div class="phone-mockup">
+            <div class="notch"></div>
+            <!-- The iframe points to our single link page -->
+            <iframe src="link.html" id="live-preview-frame"></iframe>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <script>
+      // Check template from URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const template = urlParams.get("template");
+      if (template) {
+        document.getElementById("live-preview-frame").src =
+          `link.html?theme=${template}`;
+        // Ideally switch to 'المظهر' tab and select the template
+      }
+    </script>
+  </body>
+</html>
